@@ -32,7 +32,7 @@ exports.initializePayment = async (req, res) => {
             reference,
             amount: product.price * quantity,
             redirect_url: "https://www.google.com",
-            notification_url: 'https://payment-gateway-ch8.onrender.com/payment-webhook'
+            notification_url: 'https://payment-initialization.onrender.com/payment-webhook'
         }
         console.log('Payment reference:', reference);
         console.log('Payment Data:', paymentData);
